@@ -1271,7 +1271,11 @@ function toggleMyInfo(contentId, arrowId) {
           sessionStorage.setItem('you_calendar', data.sajuInfo.youCalendar);
       }
 
-      location.href = `${data.itemType}_result.html?orderId=${encodeURIComponent(orderId)}&paymentKey=revisit`;
+      const itemType = data.itemType === 'pig2026' &&
+          data.itemName === '2027 정미년 프리미엄 사주'
+          ? 'pig2027'
+          : data.itemType;
+      location.href = `${itemType}_result.html?orderId=${encodeURIComponent(orderId)}&paymentKey=revisit`;
   }
 
   window.realGoogleLogin = function() {

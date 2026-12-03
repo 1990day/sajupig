@@ -181,7 +181,7 @@
 
         if (!TEST_MODE && (!paymentKey || !sajuYear)) {
             alert("정상적인 결제 내역이 확인되지 않았습니다! 결제 페이지로 이동합니다.");
-            location.href = "pig2026.html";
+            location.href = "pig2027.html";
         }
 
         const fullNames = {
@@ -1618,7 +1618,7 @@
                 } catch (error) {
                     console.error("진짜 에러 상세 정보:", error);
                     alert("결제 처리 중 문제가 발생했습니다. 결제창으로 이동합니다."); 
-                    window.location.replace("pig2026.html"); 
+                    window.location.replace("pig2027.html"); 
                     return; 
                 }
             } else {
@@ -1711,7 +1711,7 @@
                             await setDoc(purchaseRef, {
                                 orderId: orderId,
                                 itemName: "2027 정미년 프리미엄 사주",
-                                itemType: "pig2026",
+                                itemType: "pig2027",
                                 purchaseDate: new Date().toISOString(),
                                 sajuInfo: {
                                     year: readSajuInput('saju_year'),
